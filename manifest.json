@@ -1,0 +1,21 @@
+{
+  "name": "Portal SMANDAKUM - SMAN 2 Kumai",
+  "short_name": "SMANDAKUM",
+  "description": "Pusat Layanan dan Aplikasi Digital SMAN 2 Kumai dalam Satu Pintu",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#EEF5FF",
+  "theme_color": "#4F8EF7",
+  "icons": [
+    {
+      "src": "https://iili.io/oAPZUnj.webp",
+      "sizes": "192x192",
+      "type": "image/webp"
+    },
+    {
+      "src": "https://iili.io/oAPZUnj.webp",
+      "sizes": "512x512",
+      "type": "image/webp"
+    }
+  ]
+}
